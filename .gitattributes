@@ -1,0 +1,7 @@
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.sol filter=lfs diff=lfs merge=lfs -text
+*.cs filter=lfs diff=lfs merge=lfs -text
+*.dslyb filter=lfs diff=lfs merge=lfs -text
+*.dylibb filter=lfs diff=lfs merge=lfs -text
+*.dylib filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
